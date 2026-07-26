@@ -1,0 +1,13 @@
+# Terraform — exclude large provider files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# Lambda zip
+terraform/lambda.zip
+
+# Python
+__pycache__/
+*.pyc
