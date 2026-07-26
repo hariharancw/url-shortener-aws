@@ -124,3 +124,4 @@ Deletes all AWS resources. Code remains safe in this repository — redeploy any
 ---
 
 Built as a hands-on DevOps portfolio project to demonstrate Infrastructure as Code, serverless architecture, and CI/CD automation on AWS.
+
